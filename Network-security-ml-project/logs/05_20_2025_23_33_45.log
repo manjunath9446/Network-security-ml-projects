@@ -1,0 +1,4 @@
+[ 2025-05-20 23:33:48,299 ] 25 root - INFO - MONGO_URL already defined globally: 'mongodb+srv://manjurk9446:manju9446@cluster0.dqtcby7.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0&tls=true&tlsAllowInvalidCertificates=true'
+[ 2025-05-20 23:33:48,304 ] 27 root - INFO - Using CA bundle from certifi: E:\emp\envs\myenv\Lib\site-packages\certifi\cacert.pem
+[ 2025-05-20 23:33:49,808 ] 15 root - INFO - initiate data inegestion
+[ 2025-05-20 23:33:49,808 ] 93 root - INFO - --- Finished export_collection_as_dataframe ---

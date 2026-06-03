@@ -1,0 +1,3 @@
+[ 2025-05-20 23:16:11,081 ] 17 root - INFO - data_ingestion.py: MONGO_URL from os.getenv at module load: 'None'
+[ 2025-05-20 23:16:11,082 ] 23 root - INFO - DataIngestion initialized. Configured DB: 'Manju', Collection: 'Network_data'
+[ 2025-05-20 23:16:11,082 ] 15 root - INFO - initiate data inegestion

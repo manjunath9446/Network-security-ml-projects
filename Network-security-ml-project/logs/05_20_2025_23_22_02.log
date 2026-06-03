@@ -1,0 +1,50 @@
+[ 2025-05-20 23:22:06,626 ] 31 root - INFO - Starting main application pipeline...
+[ 2025-05-20 23:22:06,626 ] 37 root - INFO - DataIngestionConfig created: DB='Manju', Collection='Network_data'
+[ 2025-05-20 23:22:06,627 ] 32 root - INFO - DataIngestion initialized. Config DB: 'Manju', Config Coll: 'Network_data'. Module MONGO_URL status: 'NOT SET'
+[ 2025-05-20 23:22:06,627 ] 41 root - INFO - Attempting to initiate data ingestion...
+[ 2025-05-20 23:22:06,627 ] 191 root - INFO - ====== Starting Data Ingestion Pipeline Stage ======
+[ 2025-05-20 23:22:06,627 ] 40 root - INFO - --- Starting export_collection_as_dataframe ---
+[ 2025-05-20 23:22:06,627 ] 45 root - INFO - Using Database Name: 'Manju'
+[ 2025-05-20 23:22:06,628 ] 46 root - INFO - Using Collection Name: 'Network_data'
+[ 2025-05-20 23:22:06,628 ] 48 root - INFO - Using MONGO_URL (from module scope): 'None'
+[ 2025-05-20 23:22:06,628 ] 51 root - ERROR - CRITICAL: MONGODB_URL is not set or is empty in environment (checked in export_collection_as_dataframe).
+[ 2025-05-20 23:22:06,628 ] 117 root - ERROR - Configuration or Value Error in export_collection_as_dataframe: MONGODB_URL environment variable not set or is empty.
+Traceback (most recent call last):
+  File "E:\ML projects\fastapi\networksecurity\components\data_ingestion.py", line 52, in export_collection_as_dataframe
+    raise ValueError("MONGODB_URL environment variable not set or is empty.")
+ValueError: MONGODB_URL environment variable not set or is empty.
+[ 2025-05-20 23:22:06,630 ] 126 root - INFO - --- Finished export_collection_as_dataframe ---
+[ 2025-05-20 23:22:06,630 ] 214 root - ERROR - Critical error in initiate_data_ingestion: Error occured in python script name [E:\ML projects\fastapi\networksecurity\components\data_ingestion.py] line number [52] error message[MONGODB_URL environment variable not set or is empty.]
+Traceback (most recent call last):
+  File "E:\ML projects\fastapi\networksecurity\components\data_ingestion.py", line 52, in export_collection_as_dataframe
+    raise ValueError("MONGODB_URL environment variable not set or is empty.")
+ValueError: MONGODB_URL environment variable not set or is empty.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\ML projects\fastapi\networksecurity\components\data_ingestion.py", line 192, in initiate_data_ingestion
+    dataframe = self.export_collection_as_dataframe()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ML projects\fastapi\networksecurity\components\data_ingestion.py", line 118, in export_collection_as_dataframe
+    raise NetworksecurityException(ve, sys)
+networksecurity.exception.exception.NetworksecurityException: Error occured in python script name [E:\ML projects\fastapi\networksecurity\components\data_ingestion.py] line number [52] error message[MONGODB_URL environment variable not set or is empty.]
+[ 2025-05-20 23:22:06,631 ] 48 root - ERROR - NetworksecurityException in main: MONGODB_URL environment variable not set or is empty.
+Traceback (most recent call last):
+  File "E:\ML projects\fastapi\networksecurity\components\data_ingestion.py", line 52, in export_collection_as_dataframe
+    raise ValueError("MONGODB_URL environment variable not set or is empty.")
+ValueError: MONGODB_URL environment variable not set or is empty.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\ML projects\fastapi\main.py", line 42, in <module>
+    data_ingestion_artifact = data_ingestion.initiate_data_ingestion()
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ML projects\fastapi\networksecurity\components\data_ingestion.py", line 192, in initiate_data_ingestion
+    dataframe = self.export_collection_as_dataframe()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ML projects\fastapi\networksecurity\components\data_ingestion.py", line 118, in export_collection_as_dataframe
+    raise NetworksecurityException(ve, sys)
+networksecurity.exception.exception.NetworksecurityException: Error occured in python script name [E:\ML projects\fastapi\networksecurity\components\data_ingestion.py] line number [52] error message[MONGODB_URL environment variable not set or is empty.]
+[ 2025-05-20 23:22:06,632 ] 51 root - INFO - Main application pipeline finished.

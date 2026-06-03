@@ -1,0 +1,15 @@
+[ 2025-05-20 23:10:24,564 ] 29 root - INFO - MONGO_URL already defined globally: 'None'
+[ 2025-05-20 23:10:24,564 ] 36 root - INFO - DataIngestion initialized. Configured DB: 'Manju', Collection: 'Network_data'
+[ 2025-05-20 23:10:24,564 ] 13 root - INFO - initiate data inegestion
+[ 2025-05-20 23:10:24,564 ] 42 root - INFO - --- Starting export_collection_as_dataframe ---
+[ 2025-05-20 23:10:24,564 ] 47 root - INFO - CONFIG CHECK -> Database Name from config object: 'Manju'
+[ 2025-05-20 23:10:24,564 ] 48 root - INFO - CONFIG CHECK -> Collection Name from config object: 'Network_data'
+[ 2025-05-20 23:10:24,565 ] 54 root - INFO - ASSIGNED -> Local database_name: 'Manju'
+[ 2025-05-20 23:10:24,565 ] 55 root - INFO - ASSIGNED -> Local collection_name: 'Network_data'
+[ 2025-05-20 23:10:24,566 ] 59 root - INFO - MONGO_URL being used: 'None'
+[ 2025-05-20 23:10:24,566 ] 62 root - ERROR - CRITICAL: MONGODB_URL is not set or is empty. Cannot connect.
+[ 2025-05-20 23:10:24,566 ] 117 root - ERROR - ValueError in export_collection_as_dataframe: MONGODB_URL environment variable not set or is empty.
+Traceback (most recent call last):
+  File "E:\ML projects\fastapi\networksecurity\components\data_ingestion.py", line 63, in export_collection_as_dataframe
+    raise ValueError("MONGODB_URL environment variable not set or is empty.")
+ValueError: MONGODB_URL environment variable not set or is empty.

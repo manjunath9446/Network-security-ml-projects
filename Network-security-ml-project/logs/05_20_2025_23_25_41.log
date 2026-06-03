@@ -1,0 +1,2 @@
+[ 2025-05-20 23:25:45,382 ] 24 root - INFO - MONGO_URL already defined globally: 'mongodb+srv://manjurk9446:manju9446@cluster0.dqtcby7.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0&tls=true&tlsAllowInvalidCertificates=true'
+[ 2025-05-20 23:25:45,382 ] 15 root - INFO - initiate data inegestion

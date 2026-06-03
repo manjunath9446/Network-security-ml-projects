@@ -1,0 +1,2 @@
+[ 2025-05-20 22:48:37,986 ] 13 root - INFO - initiate data inegestion
+[ 2025-05-20 22:48:37,987 ] 26 root - INFO - Exporting collection from MongoDB as dataframe

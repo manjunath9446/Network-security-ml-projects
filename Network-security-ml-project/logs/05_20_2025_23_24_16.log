@@ -1,0 +1,11 @@
+[ 2025-05-20 23:24:19,681 ] 24 root - INFO - MONGO_URL already defined globally: 'mongodb+srv://manjurk9446:manju9446@cluster0.dqtcby7.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0&tls=true&tlsAllowInvalidCertificates=true'
+[ 2025-05-20 23:24:19,681 ] 31 root - INFO - Starting main application pipeline...
+[ 2025-05-20 23:24:19,681 ] 37 root - INFO - DataIngestionConfig created: DB='Manju', Collection='Network_data'
+[ 2025-05-20 23:24:19,681 ] 41 root - INFO - Attempting to initiate data ingestion...
+[ 2025-05-20 23:24:19,682 ] 50 root - ERROR - An unexpected error occurred in main: 'DataIngestion' object has no attribute 'initiate_data_ingestion'
+Traceback (most recent call last):
+  File "E:\ML projects\fastapi\main.py", line 42, in <module>
+    data_ingestion_artifact = data_ingestion.initiate_data_ingestion()
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataIngestion' object has no attribute 'initiate_data_ingestion'
+[ 2025-05-20 23:24:19,684 ] 51 root - INFO - Main application pipeline finished.

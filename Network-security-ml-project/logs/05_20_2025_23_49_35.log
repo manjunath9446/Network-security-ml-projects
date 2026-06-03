@@ -1,0 +1,35 @@
+[ 2025-05-20 23:49:35,804 ] 31 root - INFO - DataIngestion initialized. Config DB: 'Manju', Config Coll: 'Network_data'. Module MONGO_URL status: 'SET'
+[ 2025-05-20 23:49:35,804 ] 15 root - INFO - initiate data inegestion
+[ 2025-05-20 23:49:35,804 ] 195 root - INFO - ====== Starting Data Ingestion Pipeline Stage ======
+[ 2025-05-20 23:49:35,804 ] 39 root - INFO - --- Starting export_collection_as_dataframe ---
+[ 2025-05-20 23:49:35,804 ] 44 root - INFO - Using Database Name: 'Manju'
+[ 2025-05-20 23:49:35,804 ] 45 root - INFO - Using Collection Name: 'Network_data'
+[ 2025-05-20 23:49:35,804 ] 46 root - INFO - Using MONGO_URL (from module scope): 'mongodb+srv://manjurk9446:manju9446@cluster0.dqtcby7.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0&tls=true&tlsAllowInvalidCertificates=true'
+[ 2025-05-20 23:49:35,806 ] 60 root - INFO - Attempting to create MongoClient with URL: 'mongodb+srv://manjurk9446:manju9446@cluster0.dqtcby7.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0&tls=true&tlsAllowInvalidCertificates=true'
+[ 2025-05-20 23:49:35,812 ] 68 root - INFO - Using CA bundle from certifi: E:\emp\envs\myenv\Lib\site-packages\certifi\cacert.pem
+[ 2025-05-20 23:49:38,899 ] 77 root - INFO - Successfully connected to MongoDB server.
+[ 2025-05-20 23:49:38,899 ] 93 root - INFO - Accessed MongoDB collection: Manju.Network_data
+[ 2025-05-20 23:49:38,899 ] 95 root - INFO - Counting documents in Manju.Network_data...
+[ 2025-05-20 23:49:38,960 ] 97 root - INFO - COUNT from MongoDB: Found 10000 documents in 'Manju.Network_data'.
+[ 2025-05-20 23:49:38,960 ] 99 root - INFO - Fetching documents from Manju.Network_data...
+[ 2025-05-20 23:49:43,420 ] 102 root - INFO - LENGTH of list(cursor): Fetched 10000 documents into list.
+[ 2025-05-20 23:49:43,565 ] 110 root - INFO - DataFrame created. Shape: (10000, 51). Columns: ['_id', 'id', 'NumDots', 'SubdomainLevel', 'PathLevel', 'UrlLength', 'NumDash', 'NumDashInHostname', 'AtSymbol', 'TildeSymbol', 'NumUnderscore', 'NumPercent', 'NumQueryComponents', 'NumAmpersand', 'NumHash', 'NumNumericChars', 'NoHttps', 'RandomString', 'IpAddress', 'DomainInSubdomains', 'DomainInPaths', 'HttpsInHostname', 'HostnameLength', 'PathLength', 'QueryLength', 'DoubleSlashInPath', 'NumSensitiveWords', 'EmbeddedBrandName', 'PctExtHyperlinks', 'PctExtResourceUrls', 'ExtFavicon', 'InsecureForms', 'RelativeFormAction', 'ExtFormAction', 'AbnormalFormAction', 'PctNullSelfRedirectHyperlinks', 'FrequentDomainNameMismatch', 'FakeLinkInStatusBar', 'RightClickDisabled', 'PopUpWindow', 'SubmitInfoToEmail', 'IframeOrFrame', 'MissingTitle', 'ImagesOnlyInForm', 'SubdomainLevelRT', 'UrlLengthRT', 'PctExtResourceUrlsRT', 'AbnormalExtFormActionR', 'ExtMetaScriptLinkRT', 'PctExtNullSelfRedirectHyperlinksRT', 'CLASS_LABEL']
+[ 2025-05-20 23:49:43,578 ] 114 root - INFO - Dropped '_id' column.
+[ 2025-05-20 23:49:43,578 ] 117 root - INFO - Replaced 'na' string with np.nan.
+[ 2025-05-20 23:49:43,733 ] 129 root - INFO - MongoDB client closed.
+[ 2025-05-20 23:49:43,733 ] 130 root - INFO - --- Finished export_collection_as_dataframe ---
+[ 2025-05-20 23:49:43,769 ] 134 root - INFO - --- Starting export_data_into_feature_store ---
+[ 2025-05-20 23:49:43,769 ] 136 root - INFO - Feature store file path: Artifacts\05_20_2025_23_49_35\data_ingestion\feature_store\Phishing_Legitimate_full.csv
+[ 2025-05-20 23:49:43,771 ] 140 root - INFO - Ensured directory exists for feature store: Artifacts\05_20_2025_23_49_35\data_ingestion\feature_store
+[ 2025-05-20 23:49:44,338 ] 143 root - INFO - DataFrame saved to feature store: Artifacts\05_20_2025_23_49_35\data_ingestion\feature_store\Phishing_Legitimate_full.csv. Shape: (10000, 50)
+[ 2025-05-20 23:49:44,338 ] 144 root - INFO - --- Finished export_data_into_feature_store ---
+[ 2025-05-20 23:49:44,338 ] 152 root - INFO - --- Starting split_data_as_train_test ---
+[ 2025-05-20 23:49:44,338 ] 157 root - INFO - DataFrame shape before train_test_split: (10000, 50)
+[ 2025-05-20 23:49:44,338 ] 165 root - INFO - Using train_test_split_ratio: 0.2
+[ 2025-05-20 23:49:44,346 ] 171 root - INFO - Performed train test split. Train set shape: (8000, 50), Test set shape: (2000, 50)
+[ 2025-05-20 23:49:44,346 ] 177 root - INFO - Ensured directories exist for train/test data output.
+[ 2025-05-20 23:49:44,346 ] 179 root - INFO - Exporting training data to: Artifacts\05_20_2025_23_49_35\data_ingestion\ingested\Train.csv
+[ 2025-05-20 23:49:44,782 ] 182 root - INFO - Exporting testing data to: Artifacts\05_20_2025_23_49_35\data_ingestion\ingested\Test.csv
+[ 2025-05-20 23:49:44,911 ] 185 root - INFO - --- Finished split_data_as_train_test ---
+[ 2025-05-20 23:49:44,913 ] 214 root - INFO - Data ingestion successful. Artifact: DataingestionArtifact(trained_file_path='Artifacts\\05_20_2025_23_49_35\\data_ingestion\\ingested\\Train.csv', test_file_path='Artifacts\\05_20_2025_23_49_35\\data_ingestion\\ingested\\Test.csv', feature_store_file_path='Artifacts\\05_20_2025_23_49_35\\data_ingestion\\feature_store\\Phishing_Legitimate_full.csv')
+[ 2025-05-20 23:49:44,913 ] 215 root - INFO - ====== Finished Data Ingestion Pipeline Stage ======

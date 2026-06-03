@@ -1,0 +1,3 @@
+[ 2025-05-20 23:06:26,140 ] 24 root - INFO - MONGO_URL already defined globally: 'None'
+[ 2025-05-20 23:06:26,140 ] 13 root - INFO - initiate data inegestion
+[ 2025-05-20 23:06:26,141 ] 33 root - INFO - Exporting collection from MongoDB as dataframe
