@@ -23,30 +23,7 @@ Features
 
 ✅ Scalable MLOps-Friendly Architecture
 
-Project Architecture
-Network-security-ml-project
-│
-├── networksecurity/
-│   ├── components/
-│   ├── pipeline/
-│   ├── entity/
-│   ├── configuration/
-│   ├── utils/
-│   ├── logging/
-│   └── exception/
-│
-├── notebook/
-│
-├── artifacts/
-│
-├── templates/
-│
-├── static/
-│
-├── app.py
-├── requirements.txt
-├── setup.py
-└── README.md
+
 Tech Stack
 Programming Language
 Python
@@ -110,26 +87,7 @@ python app.py
 or
 
 uvicorn app:app --reload
-Machine Learning Pipeline
-Network Data
-      │
-      ▼
-Data Ingestion
-      │
-      ▼
-Data Validation
-      │
-      ▼
-Data Transformation
-      │
-      ▼
-Model Training
-      │
-      ▼
-Model Evaluation
-      │
-      ▼
-Prediction
+
 Use Cases
 Intrusion Detection
 Malicious Traffic Detection
